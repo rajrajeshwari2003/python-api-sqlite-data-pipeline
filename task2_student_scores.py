@@ -1,14 +1,15 @@
+import os
 import requests
 import pandas as pd
 import matplotlib.pyplot as plt
-import os 
+
 # API endpoint
 url = "https://api.mockapi.com/students"
 
-# API authentication
+# API key is read from an environment variable
 headers = {
-    "x-api-key": os.environ["API_KEY"]"
-"
+    "x-api-key": os.environ["API_KEY"]
+
 }
 
 try:
