@@ -34,6 +34,67 @@ The project consists of three tasks:
 - **Database:** SQLite
 - **Data Visualization:** Matplotlib
 
+## Sample Outputs
+
+### 1. Books API Integration
+
+```text
+API connection successful!
+
+Books successfully stored!
+
+Books Retrieved from Database:
+
+(11, 'Learning Python', 'Mark Lutz', 1999)
+(12, 'Python For Data Analysis', 'Wes McKinney', 2012)
+(13, 'Fluent Python', 'Luciano Ramalho', 2015)
+(14, 'Black Hat Python', ...)
+```
+
+### 2. Student Test Score Analysis
+
+```text
+API connection successful!
+
+Student Test Scores:
+
+          student_name  score
+0          Kenton Conn    914
+1        Kiara Schaden    563
+2       Ardella Ruecker    128
+3           Reta Olson    524
+4  Brant Keeling-Thiel    965
+5     Stephan Jenkins    414
+6        Vinnie Larkin    446
+7  Alexandria MacGyver    843
+8          Willa Stark     84
+9          Adele Jerde    353
+
+Average Student Score: 523.4
+```
+
+A bar chart is also generated using Matplotlib to visualize individual student scores.
+
+### 3. CSV to SQLite
+
+```text
+Database connected successfully!
+Users table created successfully!
+CSV data inserted successfully!
+
+User Information Stored in Database:
+
+(1, 'Rahul Sharma', 'rahul@gmail.com')
+(2, 'Priya Patel', 'priya@gmail.com')
+(3, 'Amit Kumar', 'amit@gmail.com')
+(4, 'Sneha Rao', 'sneha@gmail.com')
+(5, 'Ananya Singh', 'ananya@gmail.com')
+
+Database connection closed.
+```
+
+**Note:** API-generated book and student records may vary between executions. The outputs above are examples from successful test runs.
+
 ## Project Structure
 
 ```text
